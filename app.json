@@ -3,7 +3,6 @@
     "name": "Cinema",
     "slug": "Cinema",
     "version": "1.0.0",
-    "scheme": "myapp",
 
     "web": {
       "favicon": "./assets/favicon.png",
