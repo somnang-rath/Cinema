@@ -12,13 +12,12 @@ export default function HomeScreen() {
     try {
       const movieData = await getMovies();
       setMovies(movieData);
-      console.log('Movies loaded successfully:', movieData);
     } catch (error) {
       console.error('Error loading movies:', error);
     }
   };
   return (
-    <View className="my-14 flex-grow">
+    <View className="my-14 mb-36 flex-grow">
       <Header />
       <Text className="text-center text-2xl font-bold text-blue-500 ">Now Showing</Text>
       <FlatList
